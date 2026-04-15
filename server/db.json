@@ -1,0 +1,134 @@
+{
+  "studentDashboard": {
+    "student": {
+      "name": "Alex Student",
+      "rollNo": "4JN22CS010",
+      "department": "CSE",
+      "batch": 2028,
+      "totalMarks": 120,
+      "tierEligibility": "above_5lpa",
+      "gateConfirmed": false
+    },
+    "statusCounts": { "approved": 3, "pending": 1, "rejected": 0 },
+    "checkpointCards": [
+      {
+        "code": "coding_problems",
+        "name": "Coding Platforms",
+        "deadline": "2026-12-31T00:00:00Z",
+        "statusDot": "partial",
+        "verifiedMarks": 30,
+        "maxMarks": 50,
+        "approvedSubItems": 1,
+        "totalSubItems": 3
+      },
+      {
+        "code": "certificates",
+        "name": "Certificates",
+        "deadline": "2026-12-31T00:00:00Z",
+        "statusDot": "all_approved",
+        "verifiedMarks": 20,
+        "maxMarks": 20,
+        "approvedSubItems": 2,
+        "totalSubItems": 2
+      }
+    ]
+  },
+  "studentCheckpoints": [
+    {
+      "code": "coding_problems",
+      "name": "Coding Platforms",
+      "deadline": "2026-12-31T00:00:00Z",
+      "subItems": [
+        { "code": "leetcode", "label": "LeetCode Profile", "tier": "tier1", "marksOnApproval": 10, "submission": { "status": "approved", "marksAwarded": 10 } },
+        { "code": "hackerrank", "label": "HackerRank Profile", "tier": "tier1", "marksOnApproval": 20, "submission": { "status": "pending" } },
+        { "code": "codeforces", "label": "Codeforces Profile", "tier": "tier2", "marksOnApproval": 20 }
+      ]
+    },
+    {
+      "code": "certificates",
+      "name": "Certificates",
+      "deadline": "2026-12-31T00:00:00Z",
+      "subItems": [
+        { "code": "aws_cloud", "label": "AWS Cloud Practitioner", "tier": "tier2", "marksOnApproval": 20, "submission": { "status": "approved", "marksAwarded": 20 } }
+      ]
+    }
+  ],
+  "studentSubmissions": {
+    "coding_problems": [
+      { "_id": "1", "subItemCode": "leetcode", "submittedAt": "2026-04-12T10:00:00Z", "status": "approved", "marksAwarded": 10, "proofUrl": "https://leetcode.com/alex" },
+      { "_id": "2", "subItemCode": "hackerrank", "submittedAt": "2026-04-12T10:30:00Z", "status": "pending", "proofUrl": "https://hackerrank.com/alex" }
+    ],
+    "certificates": [
+      { "_id": "3", "subItemCode": "aws_cloud", "submittedAt": "2026-04-10T09:00:00Z", "status": "approved", "marksAwarded": 20, "proofUrl": "https://aws.amazon.com/verification" }
+    ]
+  },
+  "adminDashboard": {
+    "totalStudents": 150,
+    "pendingVerifications": 12,
+    "upcomingDeadlines": 2,
+    "deptBreakdown": {
+      "CSE": { "above_10lpa": 10, "above_5lpa": 40, "upto_5lpa": 20, "not_eligible": 5, "total": 75 },
+      "ISE": { "above_10lpa": 5, "above_5lpa": 30, "upto_5lpa": 15, "not_eligible": 10, "total": 60 }
+    }
+  },
+  "adminQueue": {
+    "total": 1,
+    "pages": 1,
+    "submissions": [
+      {
+        "_id": "s1",
+        "student": { "name": "Alex Student", "rollNo": "4JN22CS010", "department": "CSE" },
+        "checkpointName": "Coding Platforms",
+        "subItemLabel": "HackerRank Profile",
+        "submittedAt": "2026-04-12T10:30:00Z",
+        "proofType": "link",
+        "proofUrl": "https://hackerrank.com/alex",
+        "maxMarks": 20
+      }
+    ]
+  },
+  "adminCheckpoints": [
+    {
+      "code": "coding_problems",
+      "name": "Coding Platforms",
+      "deadline": "2026-12-31T00:00:00Z",
+      "subItems": [ {}, {}, {} ]
+    },
+    {
+      "code": "certificates",
+      "name": "Certificates",
+      "deadline": "2026-12-31T00:00:00Z",
+      "subItems": [ {} ]
+    }
+  ],
+  "adminStudentDetail": {
+    "student": { "name": "Alex Student", "rollNo": "4JN22CS010", "department": "CSE", "batch": 2028, "totalMarks": 120, "tierEligibility": "above_5lpa" },
+    "scoreBreakdown": {
+      "coding_problems": { "name": "Coding Platforms", "totalMarks": 30, "approvedCount": 1, "pendingCount": 1 },
+      "certificates": { "name": "Certificates", "totalMarks": 20, "approvedCount": 2, "pendingCount": 0 }
+    },
+    "submissionsByCheckpoint": {
+      "coding_problems": {
+        "checkpoint": { "name": "Coding Platforms" },
+        "submissions": [
+          { "_id": "1", "subItemCode": "leetcode", "submittedAt": "2026-04-12T10:00:00Z", "status": "approved", "marksAwarded": 10, "reviewedAt": "2026-04-12T11:00:00Z", "reviewedBy": { "name": "System Admin" } }
+        ]
+      }
+    },
+    "auditLogs": [
+      { "_id": "a1", "action": "SUBMISSION_APPROVED", "performedBy": { "adminName": "System Admin" }, "timestamp": "2026-04-12T11:00:00Z", "details": { "marksAwarded": 10 } }
+    ]
+  },
+  "adminShortlist": [
+    { "_id": "1", "name": "Elite Coder", "rollNo": "4JN22CS001", "department": "CSE", "totalMarks": 210, "tierEligibility": "above_10lpa" },
+    { "_id": "2", "name": "Pro Developer", "rollNo": "4JN22CS002", "department": "CSE", "totalMarks": 220, "tierEligibility": "above_10lpa" }
+  ],
+  "adminAuditLogs": {
+    "total": 1,
+    "pages": 1,
+    "logs": [
+      { "_id": "l1", "action": "SUBMISSION_APPROVED", "performedBy": { "adminName": "System Admin" }, "affectedStudent": { "studentName": "Alex Student", "studentRollNo": "4JN22CS010" }, "timestamp": "2026-04-12T11:00:00Z", "details": { "marksAwarded": 10 } },
+      { "_id": "l2", "action": "PASSWORD_RESET", "performedBy": { "adminName": "System Admin" }, "affectedStudent": { "studentName": "John Doe", "studentRollNo": "4JN22IS005" }, "timestamp": "2026-04-12T11:05:00Z", "details": {} }
+    ]
+  }
+}
